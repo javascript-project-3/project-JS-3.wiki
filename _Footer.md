@@ -1,10 +1,8 @@
 JavaScript 프로젝트
 =========
 
-
++ 주소목록
 [메인페이지](http://localhost:5500/)
-+ 목록
- + 목록
 
 [로그인페이지](http://localhost:5500/login.html)
 
