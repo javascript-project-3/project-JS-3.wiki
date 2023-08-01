@@ -12,7 +12,7 @@ JavaScript 프로젝트💯 3️⃣조 정진이효
 ---------
 # 컨벤션
 ```
-- 깃 초기 세팅: 스크럽 - 조원 github 이용방법 [pull,push]
+[[- 깃 초기 세팅: 스크럽 - 조원 github 이용방법 [pull,push]]]
 - style:페이지 css 수정, 이미지,파비콘 경로 수정, Fixes#이슈
 - ESLint 설치 방법
 - config 모바일 및 컬러 설정
