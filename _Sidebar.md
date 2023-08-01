@@ -20,7 +20,7 @@
 
 + [깃 커밋 컨벤션](https://github.com/javascript-project-3/project-JS-3/wiki/%EA%B9%83-%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
-+ [기록]
++ [기록](https://github.com/javascript-project-3/project-JS-3/wiki/%EA%B8%B0%EB%A1%9D)
 
 + [작업내용](https://github.com/javascript-project-3/project-JS-3/wiki/%EC%9E%91%EC%97%85-%EB%82%B4%EC%9A%A9)
 
