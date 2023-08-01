@@ -12,4 +12,7 @@
 
 [검색페이지](http://localhost:5500/search.html)
 
-기획문서
+
++ 팀규칙
+
+[컨벤션]
