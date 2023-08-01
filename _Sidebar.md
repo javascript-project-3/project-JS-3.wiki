@@ -14,7 +14,7 @@
 
 + [기획문서](https://github.com/javascript-project-3/project-JS-3/wiki/%EA%B8%B0%ED%9A%8D%EB%AC%B8%EC%84%9C)
 
-+ [컨벤션]
++ [컨벤션](https://github.com/javascript-project-3/project-JS-3/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 + [팀규칙](https://github.com/javascript-project-3/project-JS-3/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99)
 
