@@ -18,7 +18,7 @@
 
 + [팀규칙](https://github.com/javascript-project-3/project-JS-3/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99)
 
-+ [깃 커밋 컨벤션]
++ [깃 커밋 컨벤션](https://github.com/javascript-project-3/project-JS-3/wiki/%EA%B9%83-%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 + [기록]
 
