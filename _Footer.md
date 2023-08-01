@@ -3,6 +3,32 @@ JavaScript 프로젝트
 3조 정진이효 커밋 컨벤션
 ---------
 
-#1 랜딩페이지 (https://github.com/javascript-project-3/project-JS-3/issues/1)
+#1 [html/css] 랜딩페이지 (https://github.com/javascript-project-3/project-JS-3/issues/1)
 
+#2 [html/css] 메인페이지 (https://github.com/javascript-project-3/project-JS-3/issues/2)
 
+#3 [html/css] 헤더,푸터 영역 (https://github.com/javascript-project-3/project-JS-3/issues/3)
+
+#4 [html/css] 메인페이지 모달 (https://github.com/javascript-project-3/project-JS-3/issues/4)
+
+#5 [html/css] 회원가입 페이지 (https://github.com/javascript-project-3/project-JS-3/issues/5)
+
+#6 [html/css] 로그인 페이지 (https://github.com/javascript-project-3/project-JS-3/issues/6)
+
+#8 [html/css] 비밀번호 찾기 페이지 (https://github.com/javascript-project-3/project-JS-3/issues/8)
+
+#28 [js] header 페이지) 프로필사진 click시 메뉴창 나오게 하기 (https://github.com/javascript-project-3/project-JS-3/issues/28)
+
+#29 [js] 로그아웃 영역 페이지 - replace, localstorage (https://github.com/javascript-project-3/project-JS-3/issues/29)
+
+#39 [js] 메인 페이지 프로그램 슬라이드 구현 (https://github.com/javascript-project-3/project-JS-3/issues/39)
+
+#40 [css] landing 페이지 -animation (https://github.com/javascript-project-3/project-JS-3/issues/40)
+
+#41 [js] 회원가입 페이지 - 회원가입 기능(JSON,post) (https://github.com/javascript-project-3/project-JS-3/issues/41)
+
+#42 [js] 프로필 페이지 - JSON get (https://github.com/javascript-project-3/project-JS-3/issues/42)
+
+#43 [js] 검색 페이지 ajax,JSON생성 및 버튼 처리 (https://github.com/javascript-project-3/project-JS-3/issues/43)
+
+#44 [js] 프로필 전환 (https://github.com/javascript-project-3/project-JS-3/issues/44)
