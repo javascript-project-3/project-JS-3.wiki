@@ -24,4 +24,4 @@
 
 + [작업내용](https://github.com/javascript-project-3/project-JS-3/wiki/%EC%9E%91%EC%97%85-%EB%82%B4%EC%9A%A9)
 
-+ [3️⃣조 정진이효 커밋 컨벤션 😄]
++ [3️⃣조 정진이효 커밋 컨벤션 😄](https://github.com/javascript-project-3/project-JS-3/wiki/3%EF%B8%8F%E2%83%A3%EC%A1%B0-%EC%A0%95%EC%A7%84%EC%9D%B4%ED%9A%A8-%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98-%F0%9F%98%84)
