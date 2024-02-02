@@ -1,16 +1,16 @@
 + 주소목록
 
-[메인페이지](http://localhost:5500/)
+[메인페이지](https://javascript-project-3.github.io/project-JS-3/client/index.html)
 
-[로그인페이지](http://localhost:5500/login.html)
+[로그인페이지](https://javascript-project-3.github.io/project-JS-3/client/login.html)
 
-[랜딩페이지](http://localhost:5500/landing.html)
+[랜딩페이지](https://javascript-project-3.github.io/project-JS-3/client/landing.html)
 
-[회원가입페이지](http://localhost:5500/join.html)
+[회원가입페이지](https://javascript-project-3.github.io/project-JS-3/client/join.html)
 
-[프로필페이지](http://localhost:5500/profile_select.html)
+[프로필페이지](https://javascript-project-3.github.io/project-JS-3/client/profile_select.html)
 
-[검색페이지](http://localhost:5500/search.html)
+[검색페이지](https://javascript-project-3.github.io/project-JS-3/client/search.html)
 
 + [기획문서](https://github.com/javascript-project-3/project-JS-3/wiki/%EA%B8%B0%ED%9A%8D%EB%AC%B8%EC%84%9C)
 
